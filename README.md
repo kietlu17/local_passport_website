@@ -68,13 +68,4 @@ Các hình ảnh minh họa kết quả test API và giao diện nằm trong th�
 ![user](public/results/user.png)
 ![user2](public/results/user2.png)
 
-## Cấu hình môi trường
-Tạo file `.env` với các biến cần thiết, ví dụ:
-```
-PORT=3000
-SESSION_SECRET=your_secret
-DB_URI=mongodb://localhost:27017/local_passport_website
-```
 
-## Liên hệ
-Nếu có thắc mắc, vui lòng liên hệ qua email hoặc tạo issue trên repo.
