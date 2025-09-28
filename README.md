@@ -35,12 +35,38 @@ Server mặc định chạy ở cổng 3000.
 - Truy cập `/profile` để xem thông tin cá nhân.
 
 ### 5. Hình ảnh minh họa
-Nếu có thư mục `public/results`, bạn có thể xem các hình ảnh minh họa kết quả test tại đó:
-- login_passed.png
-- login_wrong.png
-- profile.png
-- register.png
-- logout.png
+Các hình ảnh minh họa kết quả test API và giao diện nằm trong thư mục `public/results`:
+
+#### Đăng ký tài khoản
+**API:**
+![register_by_api](public/results/register_by_api.png)
+**Giao diện:**
+![register_by_gui](public/results/register_by_gui.png)
+**View:**
+![register_view](public/results/register_view.png)
+
+#### Đăng nhập
+**API:**
+![login_by_api](public/results/login_by_api.png)
+**Giao diện:**
+![login_by_gui](public/results/login_by_gui.png)
+**View:**
+![login_view](public/results/login_view.png)
+
+#### Đăng xuất
+**API:**
+![logout_by_api](public/results/logout_by_api.png)
+**Giao diện:**
+![logout_by_gui](public/results/logout_by_gui.png)
+**View:**
+![logout_view](public/results/logout_view.png)
+
+#### Xem session
+![session](public/results/session.png)
+
+#### Xem user
+![user](public/results/user.png)
+![user2](public/results/user2.png)
 
 ## Cấu hình môi trường
 Tạo file `.env` với các biến cần thiết, ví dụ:
